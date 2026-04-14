@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Store</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+  <div class="hero-content">
+    <span class="hero-tag">New Collection</span>
+    <h2>Handmade With<br>Heart & Soul</h2>
+    <p>Every piece is crafted by hand — unique, personal, and made to last.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </div>
+</section>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+
+<div class="product-card">
+  <a href="product.html?id=1">
+    <img src="images/product1.jpg" alt="Product 1">
+  </a>
+  <div class="product-info">
+    <a href="product.html?id=1"><h3>Handmade Tote Bag</h3></a>
+    <p class="price">Rp 150.000</p>
+    <button class="btn add-to-cart" onclick="addToCart(1)">Add to Cart</button>
+  </div>
+</div>
+
+<div class="product-card">
+  <a href="product.html?id=2">
+    <img src="images/product2.jpg" alt="Product 2">
+  </a>
+  <div class="product-info">
+    <a href="product.html?id=2"><h3>Handmade Tote Bag</h3></a>
+    <p class="price">Rp 150.000</p>
+    <button class="btn add-to-cart" onclick="addToCart(2)">Add to Cart</button>
+  </div>
+</div>
+
+<div class="product-card">
+  <a href="product.html?id=3">
+    <img src="images/product3.jpg" alt="Product 3">
+  </a>
+  <div class="product-info">
+    <a href="product.html?id=3"><h3>Handmade Tote Bag</h3></a>
+    <p class="price">Rp 150.000</p>
+    <button class="btn add-to-cart" onclick="addToCart(3)">Add to Cart</button>
+  </div>
+</div>
+</div>
+  </section>
+
+<footer>
+  <div class="footer-content">
+    <p class="footer-brand">MY STORE</p>
+    <p>Handmade products crafted with love in Indonesia 🇮🇩</p>
+    <p class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">WhatsApp</a>
+      <a href="#">Email Us</a>
+    </p>
+    <p class="footer-copy">© 2026 My Store. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="js/main.js"></script>
+
+
+</body>
+</html>
